@@ -1,0 +1,194 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #000000;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #101f33;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #263b54;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #55e0d0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #55e0d0;
+        }
+
+        .inicio {
+            padding: 100px 10%;
+            background: linear-gradient(135deg, #102d4c, #081321);
+        }
+
+        .inicio h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .inicio h1 span {
+            color: #55e0d0;
+        }
+
+        .inicio p {
+            max-width: 650px;
+            color: #bdc9d8;
+            margin-bottom: 25px;
+        }
+
+        .botao {
+            display: inline-block;
+            background: #48a9ff;
+            color: #081321;
+            padding: 12px 22px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+            color: #55e0d0;
+        }
+
+        .descricao {
+            color: #bdc9d8;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: #101f33;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263b54;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #55e0d0;
+        }
+
+        .card h3 {
+            color: #48a9ff;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #bdc9d8;
+        }
+
+        .principios {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .principio {
+            background: #152943;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .principio h3 {
+            color: #55e0d0;
+            margin-bottom: 10px;
+        }
+
+        .incidentes {
+            background: #101f33;
+        }
+
+        .incidentes ol {
+            padding-left: 25px;
+            color: #bdc9d8;
+        }
+
+        .incidentes li {
+            margin-bottom: 12px;
+        }
+
+        .conclusao {
+            background: #152943;
+            padding: 25px;
+            border-radius: 12px;
+            color: #bdc9d8;
+        }
+
+        footer {
+            background: #050d17;
+            padding: 35px 10%;
+            text-align: center;
+            border-top: 1px solid #263b54;
+        }
+
+        footer h3 {
+            color: #55e0d0;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            color: #bdc9d8;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .cards,
+            .principios {
+                grid-template-columns: 1fr;
+            }
+
+            .inicio h1 {
+                font-size: 32px;
+            }
+        }
